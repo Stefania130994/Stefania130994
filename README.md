@@ -4,15 +4,9 @@ Estudiante de Tecnicatura en Análisis de Sistemas | QA Tester Manual | Formaci�
 
 Me interesa el mundo IT, especialmente el testing de software, el análisis de sistemas y la experiencia de usuario.
 
-. Sobre mí:
-
-Soy estudiante de Análisis de Sistemas y cuento con formación en Testing de Software QA Manual.
-
-Me interesa la calidad del software, el análisis de aplicaciones y la detección de errores. Disfruto aprender, resolver problemas y comprender cómo funcionan los sistemas y cómo mejorar la experiencia de quienes los utilizan.
-
 Actualmente continúo desarrollando mis conocimientos en programación, lógica y tecnologías aplicadas al desarrollo de software.
 
-. Formación académica:
+. Mi formación académica:
 
 Tecnicatura en Análisis de Sistemas — En curso.
 
@@ -38,7 +32,7 @@ Git y GitHub.
 
 UX/UI — fundamentos de diseño de experiencia e interfaz de usuario.
 
-. Proyectos
+. Proyectos:
 
 Videojuego LOTBA: participación como tester en un proyecto colaborativo de Innova Lab.
 
